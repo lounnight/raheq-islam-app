@@ -12,7 +12,6 @@ import {
   Moon,
   ScrollText,
   Settings,
-  ShieldCheck,
   Sun,
   X,
 } from 'lucide-react-native'
@@ -52,7 +51,6 @@ const MORE_ITEMS: TabItem[] = [
   { href: '/questions', label: 'الأسئلة', icon: ListChecks },
   { href: '/hijri', label: 'التقويم الهجري', icon: CalendarDays },
   { href: '/settings', label: 'الإعدادات', icon: Settings },
-  { href: '/privacy', label: 'سياسة الخصوصية', icon: ShieldCheck },
 ]
 
 const PAGE_TITLES: Record<string, string> = {
@@ -64,7 +62,6 @@ const PAGE_TITLES: Record<string, string> = {
   '/prayer': 'أوقات الصلاة',
   '/hijri': 'التقويم الهجري',
   '/settings': 'الإعدادات',
-  '/privacy': 'سياسة الخصوصية',
 }
 
 // الصفحات الرئيسية للأقسام: تظهر في القائمة السفلية، لذلك لا تحتاج سهم رجوع.
@@ -78,7 +75,6 @@ const TOP_LEVEL_ROUTES = new Set([
   '/questions',
   '/hijri',
   '/settings',
-  '/privacy',
 ])
 
 function alphaColor(value: string, opacity: number): string {
