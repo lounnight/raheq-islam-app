@@ -14,7 +14,6 @@ import {
   Settings,
   ShieldCheck,
   Sun,
-  Users,
   X,
 } from 'lucide-react-native'
 import { useState, type ComponentType } from 'react'
