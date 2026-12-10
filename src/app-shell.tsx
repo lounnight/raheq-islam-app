@@ -54,7 +54,6 @@ const MORE_ITEMS: TabItem[] = [
   { href: '/hijri', label: 'التقويم الهجري', icon: CalendarDays },
   { href: '/settings', label: 'الإعدادات', icon: Settings },
   { href: '/privacy', label: 'سياسة الخصوصية', icon: ShieldCheck },
-  { href: '/contributors', label: 'المساهمون', icon: Users },
 ]
 
 const PAGE_TITLES: Record<string, string> = {
@@ -67,7 +66,6 @@ const PAGE_TITLES: Record<string, string> = {
   '/hijri': 'التقويم الهجري',
   '/settings': 'الإعدادات',
   '/privacy': 'سياسة الخصوصية',
-  '/contributors': 'المساهمون',
 }
 
 // الصفحات الرئيسية للأقسام: تظهر في القائمة السفلية، لذلك لا تحتاج سهم رجوع.
@@ -82,7 +80,6 @@ const TOP_LEVEL_ROUTES = new Set([
   '/hijri',
   '/settings',
   '/privacy',
-  '/contributors',
 ])
 
 function alphaColor(value: string, opacity: number): string {
